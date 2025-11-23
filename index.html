@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Emisiones - ODS 11</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1><i class="fa-solid fa-city"></i> Calculadora de Impacto Ambiental</h1>
+    <p class="subtitulo">ODS 11 • Ciudades y Comunidades Sostenibles</p>
+  </header>
+    <div class="container">
+        <div class="form-container">
+            <h2><i class="fa-solid fa-car-side"></i> Datos del Vehículo</h2>
+
+            <label><i class="fa-solid fa-calendar"></i> Año del vehículo</label>
+            <input type="number" id="anio" placeholder="Ej: 2010"/>
+
+            <label><i class="fa-solid fa-road"></i> Kilómetros por mes</label>
+            <input type="number" id="km" placeholder="Km" />
+
+            <label><i class="fa-solid fa-gas-pump"></i> Tipo de combustible</label>
+            <select id="combustible"placeholder="Selecciona">
+                <option value="gasolina">Gasolina</option>
+                <option value="diesel">Diesel</option>
+                <option value="gas">Gas</option>
+            </select>
+
+            <label><i class="fa-solid fa-truck"></i> Tipo de vehículo</label>
+            <select id="tipo"placeholder="Selecciona">
+                <option value="carro">Carro</option>
+                <option value="moto">Moto</option>
+                <option value="camion">Camión</option>
+                <option value="bus">Bus urbano</option>
+                <option value="buseta">Buseta</option>
+                <option value="taxi">Taxi</option>
+            </select>
+
+            <label><i class="fa-solid fa-map-location-dot"></i> Zona de operación</label>
+            <input type="text" id="zona" placeholder="Ej: Centro, sur, norte…" />
+
+            <label><i class="fa-solid fa-id-card"></i> Matrícula del vehículo</label>
+            <input type="text" id="matricula" placeholder="ABO-026" />
+
+            <button class="btn" onclick="calcular()">
+                <i class="fa-solid fa-calculator"></i> Calcular
+            </button>
+        </div>
+        <div class="result-container">
+            <h2><i class="fa-solid fa-chart-simple"></i> Resultados</h2>
+            <div id="resultados"></div>
+            <canvas id="grafica"></canvas>
+            <canvas id="graficaArmenia"></canvas>
+        </div>
+
+    </div>
+    <script src="ods11.js"></script>
+</body>
+</html>
+
